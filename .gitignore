@@ -1,2 +1,5 @@
-# Fichiers compilés Java
-*.class
+# Bytecode compilé
+bin/
+
+# Configuration locale Claude Code
+.claude/
